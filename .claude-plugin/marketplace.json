@@ -1,0 +1,6 @@
+{
+  "name": "usagepeek-limits",
+  "description": "UsagePeek Limits Guide: a skill for working within Claude usage limits.",
+  "owner": { "name": "UsagePeek AI", "email": "support@usagepeek.com" },
+  "plugins": [{ "name": "usagepeek-limits", "source": "./" }]
+}

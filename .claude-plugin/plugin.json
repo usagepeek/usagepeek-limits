@@ -1,0 +1,15 @@
+{
+  "name": "usagepeek-limits",
+  "displayName": "UsagePeek Limits Guide",
+  "version": "0.1.0",
+  "description": "A text-only skill that helps you work within Claude usage limits: tells which limit stopped you, what gets you working again, what is using up your plan, and how to fit a big task into what you have left.",
+  "author": {
+    "name": "UsagePeek AI",
+    "email": "support@usagepeek.com",
+    "url": "https://usagepeek.com"
+  },
+  "homepage": "https://github.com/usagepeek/usagepeek-limits",
+  "repository": "https://github.com/usagepeek/usagepeek-limits",
+  "license": "MIT",
+  "keywords": ["usage", "limits", "rate-limits", "planning", "skill"]
+}
