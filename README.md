@@ -32,7 +32,7 @@ It can't see how much usage you have left, so it asks you to run `/usage` when t
 
 ## What it reads, runs and sends
 
-Nothing. The plugin is a set of Markdown files that Claude reads when you ask about limits. It collects no data and makes no network requests. Using it counts toward your limits like any other conversation.
+Nothing. The plugin is a set of Markdown files that Claude reads when you ask about limits. It collects no data and makes no network requests. Using it counts toward your limits like any other conversation. [Privacy policy](https://usagepeek.com/privacy#usagepeek-limits).
 
 ## About
 

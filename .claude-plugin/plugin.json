@@ -10,6 +10,8 @@
   },
   "homepage": "https://github.com/usagepeek/usagepeek-limits",
   "repository": "https://github.com/usagepeek/usagepeek-limits",
+  "privacyPolicyUrl": "https://usagepeek.com/privacy#usagepeek-limits",
+  "supportUrl": "https://github.com/usagepeek/usagepeek-limits/issues",
   "license": "MIT",
   "keywords": ["usage", "limits", "rate-limits", "planning", "skill"]
 }
