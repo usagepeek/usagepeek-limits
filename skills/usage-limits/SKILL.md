@@ -12,9 +12,9 @@ Give the user the next step for their situation, not a tour of every option. Ans
 
 - You cannot see the user's remaining usage. Never guess a percentage, a reset time or a token allowance. When the answer depends on it, ask them to run `/usage` and tell you what it shows, or to paste the message they got.
 - Never promise that a task will fit, or say how much a change will save.
-- Plans and rules change. The facts here were checked on 2026-12-23. If the user reports something that differs, trust what their screen shows and point them to the official page in [the reference](references/limits.md#official-pages).
+- Plans and rules change. The facts here were checked on 2026-12-23. If the user reports something that differs, trust what their screen shows and point them to the official page named in [the reference](references/limits.md#official-pages).
 - Buying credits, upgrading and changing settings are the user's decisions. Say what each does and what it costs them, and let them do it.
-- This conversation uses their plan too. Don't read files, search or start subagents to answer a question about limits, unless the task being planned needs it.
+- This conversation uses their plan too. Answer questions about limits from this skill, without reading files or searching, unless the task being planned needs it.
 
 ## 1. Find out which case it is
 
@@ -41,16 +41,16 @@ If a task was cut off, tell them that an open Claude Code session signed in with
 
 ## 3. Usage climbed faster than expected
 
-Ask them to open `/usage`. On a subscription it breaks recent usage down by skills, subagents, plugins and MCP servers, with recommendations; `d` and `w` switch between the last day and the last week. It counts only this computer, so claude.ai and other devices are missing from the breakdown.
+Ask them to open `/usage`. On a subscription it breaks recent usage down by what caused it, with recommendations; `d` and `w` switch between the last day and the last week. It counts only this computer, so claude.ai and other devices are missing from the breakdown.
 
 Then look for the likeliest cause, using what you can already see in this conversation. Name one or two, not the whole list:
 
 - **One long session for many tasks.** Every request sends the whole conversation, so even a one-line question draws usage for all of it. Fix: `/clear` between unrelated tasks, `/compact` within one.
 - **Coming back after a long break.** The first message reprocesses the full context. Fix: `/compact` before leaving, or start fresh.
-- **Many agents at once.** Each has its own context. Fix: fewer, with narrow tasks and a smaller model for simple work.
+- **A lot of work running in parallel.** Each parallel worker carries its own context. Fix: run fewer at once, with narrow tasks and a smaller model for simple work.
 - **Something running while they are away.** Scheduled tasks and loops send the full context each time they fire. Fix: stop the ones they don't need.
 - **More model or effort than the task needs.** Fix: a lighter model through `/model`, or lower effort through `/effort`, for simple work.
-- **A large CLAUDE.md or unused MCP servers.** Fix: check `/context`, trim CLAUDE.md to under about 200 lines, and turn off servers they don't use in `/mcp`.
+- **Long standing instructions or connectors they don't use.** Both can add to what is sent with every request. Fix: look at `/context`, keep the project's memory file under about 200 lines, and turn off the connectors they don't need.
 
 ## 4. Fit a task into the usage that is left
 

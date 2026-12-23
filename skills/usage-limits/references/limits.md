@@ -1,6 +1,6 @@
 # How Claude usage limits work
 
-Checked against the official pages below on 2026-12-23. Anthropic can change limits at any time, and none of these pages gives a plan's allowance in tokens or messages.
+Checked against the official pages named below on 2026-12-23. Anthropic can change limits at any time, and none of these pages gives a plan's allowance in tokens or messages.
 
 ## The limits
 
@@ -16,7 +16,7 @@ Checked against the official pages below on 2026-12-23. Anthropic can change lim
 - How much a request uses depends on the length of the conversation, the model, the effort level, and the tools and files involved.
 - Verified accounts on the Ultra plan have no 5-hour limit.
 - Team limits are per member and can't be pooled. Some Team plans also have a limit shared by the whole team.
-- Usage-based Enterprise plans and API keys have no session or weekly limits. They pay per use.
+- Usage-based Enterprise plans and pay-per-use API accounts have no session or weekly limits.
 
 ## Where to see usage
 
@@ -33,9 +33,16 @@ Checked against the official pages below on 2026-12-23. Anthropic can change lim
 
 ## Official pages
 
-- [How usage and length limits work](https://support.claude.com/en/articles/11647753-how-do-usage-and-length-limits-work)
-- [Usage limit best practices](https://support.claude.com/en/articles/9797557-usage-limit-best-practices)
-- [Usage credits for paid plans](https://support.claude.com/en/articles/12429409-manage-usage-credits-for-paid-claude-plans)
-- [Manage costs in Claude Code](https://code.claude.com/docs/en/costs)
-- [Usage limit messages in Claude Code](https://code.claude.com/docs/en/errors#youve-hit-your-session-limit)
-- [Wait for a usage limit to reset](https://code.claude.com/docs/en/interactive-mode#wait-for-a-usage-limit-to-reset)
+Tell the user to search for these titles.
+
+In the Claude Help Center:
+
+- How do usage and length limits work?
+- Usage limit best practices
+- Manage usage credits for paid Claude plans
+
+In the Claude Code documentation:
+
+- Manage costs effectively
+- Error reference, under "You've hit your session limit"
+- Interactive mode, under "Wait for a usage limit to reset"
